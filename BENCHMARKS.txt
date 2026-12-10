@@ -1,0 +1,6 @@
+memory search --fast 'daemon':
+  174 ms
+fused semantisch (warm):
+  454 ms
+Fakten im Korpus: 108
+Vektoren im Store: 5408
