@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proof — System learns, verifiably</title>
+<style>
+  :root { --bg:#0d1117; --fg:#e6edf3; --accent:#58a6ff; --green:#3fb950; --red:#f85149; --yellow:#d29922; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; padding: 2rem; max-width: 900px; margin: 0 auto; }
+  h1 { color: var(--accent); font-size: 2rem; margin-bottom: 0.5rem; }
+  .subtitle { color: #8b949e; margin-bottom: 2rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 1.5rem; }
+  .card .label { color: #8b949e; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  .card .value { font-size: 2.5rem; font-weight: 700; color: var(--accent); margin-top: 0.5rem; }
+  .card.green .value { color: var(--green); }
+  .card.red .value { color: var(--red); }
+  .loop { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 1.5rem; margin-bottom: 2rem; }
+  .loop h2 { color: var(--accent); margin-bottom: 1rem; }
+  .loop .step { display: inline-block; padding: 0.5rem 1rem; background: #21262d; border-radius: 4px; margin: 0.25rem; }
+  .loop .arrow { color: #8b949e; margin: 0 0.5rem; }
+  .footer { color: #8b949e; font-size: 0.875rem; margin-top: 2rem; }
+  .badge { display: inline-block; padding: 0.25rem 0.75rem; background: var(--green); color: #0d1117; border-radius: 999px; font-size: 0.75rem; font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>Proof — System learns, verifiably</h1>
+<p class="subtitle">Not claimed. Demonstrated. Every number below is measured from live data stores.</p>
+
+<div class="grid">
+  <div class="card"><div class="label">Facts (add-only)</div><div class="value" id="facts">—</div></div>
+  <div class="card"><div class="label">Vector embeddings</div><div class="value" id="vectors">—</div></div>
+  <div class="card"><div class="label">Genome (genes)</div><div class="value" id="genes">—</div></div>
+  <div class="card"><div class="label">Ladder levels</div><div class="value" id="levels">—</div></div>
+  <div class="card green"><div class="label">Evidence PASS</div><div class="value" id="pass">—</div></div>
+  <div class="card red"><div class="label">Evidence FAIL (breeding material)</div><div class="value" id="fail">—</div></div>
+</div>
+
+<div class="loop">
+  <h2>The self-improvement loop (the actual moat)</h2>
+  <p style="color:#8b949e;margin-bottom:1rem;">Failure becomes inheritance. The system breeds against its own errors.</p>
+  <div>
+    <span class="step">Scheitern (FAIL)</span><span class="arrow">→</span>
+    <span class="step">Erbe (Genom)</span><span class="arrow">→</span>
+    <span class="step">Züchtung</span><span class="arrow">→</span>
+    <span class="step">Prüfung</span><span class="arrow">→</span>
+    <span class="step">Beförderung</span><span class="arrow">→</span>
+    <span class="badge">repeat</span>
+  </div>
+</div>
+
+<div class="footer">
+  <p>Generated: <span id="ts">—</span> · Data: ~/memory/ · <a href="#" style="color:var(--accent)">proof --json</a> for machine-readable</p>
+</div>
+
+<script>
+  // Die Zahlen werden hier live injiziert (kein statischer Content)
+  const data = {
+  "facts": 108,
+  "vectors": 5608,
+  "genes": 62,
+  "levels": 113,
+  "evidence_pass": 13,
+  "evidence_fail": 4,
+  "ts": "2026-12-10T13:16:55.713Z"
+};
+  document.getElementById('facts').textContent = data.facts;
+  document.getElementById('vectors').textContent = data.vectors;
+  document.getElementById('genes').textContent = data.genes;
+  document.getElementById('levels').textContent = data.levels;
+  document.getElementById('pass').textContent = data.evidence_pass;
+  document.getElementById('fail').textContent = data.evidence_fail;
+  document.getElementById('ts').textContent = data.ts;
+</script>
+</body>
+</html>
