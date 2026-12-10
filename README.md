@@ -49,3 +49,16 @@ Every capability claim here has a live gate behind it in the parent system
 (evidence log with PASS *and* FAIL rows; FAILs are preserved as breeding
 material). If you want the numbers for *your* corpus, that's the first milestone
 of any engagement: **measure, then promise.**
+
+## Update 2026-12-10
+
+**Was jetzt live ist:**
+- Multi-Tenant-Konzept (`tenant` organ): Isolation per Design, jeder Mandant eigene MEMORY_DIR
+- Cross-Lingual Ingestion: DE-Wiki komplett (1.85M Artikel), EN-Wiki-Artikel werden extrahiert
+- Beweis-Dashboard: `proof` (CLI) + `proof-html` (GitHub Pages ready, siehe index.html)
+- Speed-Layer: FTS5+BM25 (268ms, skaliert flach), Embedding-Cache (5x schneller)
+
+**Was als nächstes folgt:**
+- L14 Cross-lingual DE-EN Beweis (die richtigen EN-Artikel werden gerade extrahiert)
+- Volle EN-Wiki-Ingestion (26GB, im Hintergrund)
+- StackOverflow-Ingestion (19GB) als nächster Korpus
